@@ -40,6 +40,15 @@ For timings on when these bosses are considered dead, see [Timings](#timings) be
 - Grand Mother Silk
 - Forebrothers Signis & Gron
 
+#### 1.1+
+
+- Plasmalax
+- Dreadclaw
+- Insatiable Abersham
+- Captain Bluebeard 1
+- Captain Bluebeard 2
+- Plasmidia
+
 ### Act 3
 - Bell Eater
 - Pinstress
@@ -84,6 +93,14 @@ _**All bosses not listed below can be considered defeated on the final hit.**_
 - Second Sentinel
 - Tormented Trobbio
 - Pinstress
+
+### Old Heart Cutscenes
+These have their flag set during the cutscene.
+
+- Skarrsinger Karmelita
+- Nyleth
+- Crust King Khann
+- Clover Dancers
 
 ### Others
 

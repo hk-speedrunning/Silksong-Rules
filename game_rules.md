@@ -21,7 +21,8 @@
 ### Breaks
 
 <!-- TODO: may choose to circle back to this based on future runs. -->
-- You may take short (<5min) breaks on the File Select screen, at any point.
+- You may take short (<5min) breaks on the File Select screen, at any point. 
+  - The Load Remover automatically pauses on the Title Screen to accomodate this.
 - You may take a 10 minute break per hour of runtime - you must timestamp these in your run description.
 - These breaks can be combined & taken at any time as long as the final time exceeds the requirement. The “final time" refers to RTA Gameplay time, i.e. not including your breaks already taken.
 - Breaks are UNLIMITED (within reason) for runs reaching 3 hours.
@@ -59,7 +60,7 @@ Breaks must be taken as follows:
 
 ### Game modifications
 
-- Game modifications **except the HKSRC Speed Patch**, including BepInEx & all plugins from Nexus & Thunderstore, are banned. See [this guide](https://github.com/hk-speedrunning/Silksong-Resources/blob/main/setup.md#launching-unmodded-for-runs-steam) on how to disable BepInEx.
+- All game modifications not listed below, including BepInEx & all plugins from Nexus & Thunderstore, are banned. See [this guide](https://github.com/hk-speedrunning/Silksong-Resources/blob/main/setup.md#launching-unmodded-for-runs-steam) on how to disable BepInEx.
 - Runs may be done using the [HKSRC Speed Patch](https://github.com/hk-speedrunning/Silksong.SpeedPatch), which can be configured for different runs.
   - NMG runs may enable **CourierRNGFix (CRNG)**.
   - Glitched runs may enable the above & **DowndashTransitionFix (DDTF)**.
