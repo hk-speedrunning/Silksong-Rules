@@ -45,8 +45,8 @@ For timings on when these bosses are considered dead, see [Timings](#timings) be
 - Plasmalax
 - Dreadclaw
 - Insatiable Abersham
-- Captain Bluebeard 1
-- Captain Bluebeard 2
+- Captain Blueblood 1
+- Captain Blueblood 2
 - Plasmidia
 
 ### Act 3
