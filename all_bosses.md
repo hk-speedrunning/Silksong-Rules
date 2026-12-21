@@ -111,3 +111,11 @@ These have their flag set during the cutscene.
 - Crawfather: After arena door opens
 - Palestag: After arena door opens & orbs appear
 - Lost Lace: Ending cutscene start
+
+### SoS (1.1+) Bosses
+- Plasmalax: After leaving the Gamorga via the submarine
+- Captain Blueblood 1: When the game saves shortly after finishing the dialogue with Blueblood
+- Captain Blueblood 2: After Hornet has bound the Seafarers Crest evolution
+- Dreadclaw: After the arena door opens
+- Insatiable Abersham: After Abersham explodes, and the Groll Plume appears
+- Plasmidia: Upon receiving the Hunters journal entry / When she explodes, and the Deep Pearl appears
