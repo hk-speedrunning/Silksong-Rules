@@ -113,7 +113,7 @@ These have their flag set during the cutscene.
 - Lost Lace: Ending cutscene start
 
 ### SoS (1.1+) Bosses
-- Plasmalax: After leaving the Gamorga via the submarine
+- Plasmalax: After leaving Gamorga via the submarine
 - Captain Blueblood 1: When the game saves shortly after finishing the dialogue with Blueblood
 - Captain Blueblood 2: After Hornet has bound the Seafarers Crest evolution
 - Dreadclaw: After the arena door opens
